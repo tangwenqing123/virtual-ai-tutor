@@ -1,9 +1,34 @@
-.env
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
 .DS_Store
 Thumbs.db
+
+# Project temp
+sessions_db/
+nul
 output.txt
+__pycache__/
+
+# Dev docs (not for end users)
+.trae.md
+PROMPT_CLAUDE_*.md
+ARCHITECTURE_V2*.md
 *.png
-*.jpg
+step*.png

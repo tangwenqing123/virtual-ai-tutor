@@ -46,10 +46,6 @@ def get_llm():
     base_url = os.getenv("LLM_BASE_URL", "https://api.deepseek.com/v1")
     model = os.getenv("LLM_MODEL", "deepseek-v4-flash")
 
-    print(f"DEBUG: api_key = {repr(api_key)}")
-    print(f"DEBUG: base_url = {repr(base_url)}")
-    print(f"DEBUG: model = {repr(model)}")
-
     if not api_key:
         raise ValueError("API key not found. Set LLM_API_KEY, OPENAI_API_KEY, or DEEPSEEK_API_KEY in .env")
 
@@ -59,7 +55,6 @@ def get_llm():
         base_url=base_url,
         temperature=0.7,
     )
-    print(f"DEBUG: llm created successfully")
     return llm
 
 
